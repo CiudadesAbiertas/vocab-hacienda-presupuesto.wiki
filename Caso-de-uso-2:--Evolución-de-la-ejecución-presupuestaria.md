@@ -1,5 +1,3 @@
-# Caso de uso 2: Evolución de la ejecución presupuestaria
-
 ### Descripción
 
 Contar con datos acerca de la ejecución del presupuesto representa una ventana a través de la cual se puede mostrar la situación real de cómo han manejado las entidades locales los recursos de cada partida. Por una parte, esta información es importante para las empresas que brindan o están interesadas en ofrecer servicios a los Ayuntamientos pues les permite analizar las áreas de interés y la situación real de los recursos que se ejecutan. Por otra parte, esta información puede ser empleada por organizaciones no gubernamentales o medios de comunicación interesados en informar al público acerca del estado de la ejecución del presupuesto.

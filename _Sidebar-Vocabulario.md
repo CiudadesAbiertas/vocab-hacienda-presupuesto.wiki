@@ -7,12 +7,12 @@
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* Preguntas de Competencia
+* [Preguntas de Competencia](https://guthub.com/CiudadesAbiertas/vocab-hacienda-presupuesto/sector-publico-convenio/tree/master/requirements)
 
 ***
 ## Implementación
-* Modelo Conceptual
-* Ontología (OWL)
+* [Modelo Conceptual](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/OnToology/ontology/convenio.owl/documentation/resources/images)
+* [Ontología (OWL)](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/ontology)
 
 ***
 ## Mantenimiento
@@ -20,3 +20,4 @@
 
 ***
 ## Glosario
+[Glosario](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/glossary)

@@ -7,7 +7,7 @@
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* [Preguntas de Competencia](https://guthub.com/CiudadesAbiertas/vocab-hacienda-presupuesto/sector-publico-convenio/tree/master/requirements)
+* [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/sector-publico-convenio/tree/master/requirements)
 
 ***
 ## Implementación

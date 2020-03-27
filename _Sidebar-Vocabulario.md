@@ -9,6 +9,8 @@
 #### Requisitos
 * [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/requirements)
 
+* [Glosario](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/glossary)
+
 ***
 ## Implementación
 * [Modelo Conceptual](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/OnToology/ontology/presupuesto.owl/documentation/resources/images/modeloConceptual.png)
@@ -21,6 +23,5 @@
 ## Mantenimiento
 * [Gestión de Issues](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/wiki/Gestión-de-issues)
 
-***
-## Glosario
-[Glosario](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/tree/master/glossary)
+
+
